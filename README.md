@@ -2,7 +2,7 @@
 
 [Play AI or You?](https://kchorst.github.io/ai-or-you/) · [Portfolio card](https://kchorst.github.io/#ai-or-you)
 
-A short workplace game by Kevin Horst. Make everyday calls about when to use AI, when to check it, and when to do the work yourself. Each choice reveals what you might gain or give up. Seven personal rounds are followed by five optional team-lead rounds. You can finish at any point.
+A short workplace game I created and coded with AI help as a demo for my portfolio and as stand-alone page. In this game, you choose when to use AI, when to check it, and when to do the work yourself. Each choice reveals what you might gain or give up. Seven personal rounds are followed by five optional team-lead rounds. You can finish at any point.
 
 ## Run locally
 

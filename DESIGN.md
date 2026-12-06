@@ -1,6 +1,6 @@
-# AI or You? game design
+# AI or You game design
 
-AI or You? is a short game about 12 fictional workplace decisions. It asks players to notice what they gain with faster delegation and where they prefer to keep the work, check the output, or own the decision. The summary reflects choices in that run.
+AI or You is a short game about 12 fictional workplace decisions. It asks players to notice what they gain with faster delegation and where they prefer to keep the work, check the output, or own the decision. The summary reflects choices in that run.
 
 ## Entry and exit
 

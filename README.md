@@ -6,7 +6,7 @@ A short workplace game I created and coded with AI help as a demo for my portfol
 
 ## Run locally
 
-Open [index.html](index.html) in a browser with JavaScript enabled. The game is a single HTML file with CSS and JavaScript. It makes no AI requests. Choices stay in the browser. Try this opens a suggested prompt inside the round. If you open the full prompt library from the finish screen, the game keeps your summary for the return trip.
+Open [index.html](index.html) in a browser with JavaScript enabled. The game is a single HTML file with CSS and JavaScript. It makes no AI requests. Choices stay in the browser. **Try this** opens an AI prompt or follow-up experiment based on your choice. **Next** sits at the right edge of the round’s button row. If you open the full prompt library from the finish screen, the game keeps your summary for the return trip.
 
 ## Design and research
 

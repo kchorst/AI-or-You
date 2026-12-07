@@ -9,8 +9,8 @@ AI or You is a short game about 12 fictional workplace decisions. It asks player
 | Before opening the game | The portfolio button names the game. The card gives two recognizable situations and links to the source. |
 | On arrival | A short introduction tells players they will make a few workplace calls and see a trade-off. One button starts the personal rounds. |
 | After a choice | The selected trade-off appears directly below the choices. Next and Finish are immediately available. Try this opens one relevant prompt in the round. |
-| After seven personal rounds | Play 5 team-lead rounds opens the second set of decisions. Finish takes the player straight to the summary. |
-| On finishing | The summary groups the decisions and suggests one practical action. Players who finished from a personal round can start the team-lead rounds from here. The player can also replay, open the prompt library, return to the portfolio, or open Kevin’s profile. |
+| After seven personal rounds | The final reveal shows two actions in the same row. **See my results** opens the summary. **Continue to team scenarios** starts the five optional scenarios. |
+| On finishing | The summary groups the decisions and suggests one practical action. Players who finished from a personal round can start the team scenarios from here. The player can also replay, open the prompt library, return to the portfolio, or open Kevin’s profile. |
 
 The game fits a phone, with two choices side by side and a short reveal. The optional team-lead path keeps the player’s own role open. Anyone can take that path.
 
